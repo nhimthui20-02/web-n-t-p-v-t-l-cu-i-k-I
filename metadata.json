@@ -1,0 +1,6 @@
+{
+  "name": "Physics Master – Chinh Phục Vật Lí",
+  "description": "Ứng dụng ôn tập và kiểm tra kiến thức Vật lí 11 cuối học kì I chủ đề Sóng dọc – Sóng ngang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
